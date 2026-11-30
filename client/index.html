@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en" data-theme="midnight">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>MasterTyping — Free Typing Test, Lessons & Typing Games</title>
+    <meta
+      name="description"
+      content="Learn to type faster with MasterTyping: a free typing speed test, step-by-step touch typing lessons, fun typing games, live multiplayer races, ranks, achievements and global leaderboards."
+    />
+    <meta name="keywords" content="typing test, typing practice, touch typing, typing games, wpm test, learn to type, typing lessons, typing race" />
+    <meta name="theme-color" content="#0d0f1a" />
+    <meta name="color-scheme" content="dark light" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="MasterTyping" />
+    <meta property="og:title" content="MasterTyping — Type faster. Have fun. Climb the ranks." />
+    <meta property="og:description" content="Free typing test, lessons, arcade typing games, live races, ranks and achievements." />
+    <meta property="og:image" content="/og-image.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="MasterTyping — Type faster. Have fun. Climb the ranks." />
+    <meta name="twitter:description" content="Free typing test, lessons, arcade typing games, live races, ranks and achievements." />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "MasterTyping",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Any",
+        "description": "Free typing speed test, touch typing lessons, typing games and live multiplayer races with ranks and achievements.",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      }
+    </script>
+    <script>
+      // Apply the saved theme before first paint to avoid a flash.
+      try {
+        var s = JSON.parse(localStorage.getItem('mt-settings') || '{}');
+        if (s.state && s.state.theme) document.documentElement.dataset.theme = s.state.theme;
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <h1>MasterTyping</h1>
+      <p>MasterTyping is a free typing tutor with a typing speed test, touch typing lessons, typing games and live races. Please enable JavaScript to use it.</p>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

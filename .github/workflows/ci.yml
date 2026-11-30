@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: |
+            server/package-lock.json
+            client/package-lock.json
+      - name: Install
+        run: |
+          npm ci --prefix server
+          npm ci --prefix client
+      - name: Server — typecheck, test, build
+        run: |
+          npm --prefix server run typecheck
+          npm --prefix server test
+          npm --prefix server run build
+      - name: Client — typecheck & build
+        run: npm --prefix client run build

@@ -1,0 +1,8 @@
+{
+  "name": "@mastertyping/shared",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Pure TypeScript game logic shared by the MasterTyping client and server (no dependencies).",
+  "main": "src/index.ts"
+}

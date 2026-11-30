@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /settings
+Disallow: /login
+Disallow: /register
+
+Sitemap: https://mastertyping.vercel.app/sitemap.xml
