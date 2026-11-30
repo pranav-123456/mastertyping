@@ -4,4 +4,4 @@ Disallow: /settings
 Disallow: /login
 Disallow: /register
 
-Sitemap: https://mastertyping.vercel.app/sitemap.xml
+Sitemap: https://mastertyping-three.vercel.app/sitemap.xml
